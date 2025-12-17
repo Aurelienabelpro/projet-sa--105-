@@ -1,0 +1,120 @@
+body {
+    background: linear-gradient(#424242 40%, #9a031e);
+    min-height: 100vh;
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.intro {
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+
+}
+
+.mmi{
+    width:10%;
+    margin-top: 10%;
+    margin-left: 5%;
+
+}
+.dirsae {
+    color: aliceblue;
+    text-decoration: none;
+    background-color: rgba(118, 148, 159, 0.5);
+    background-size: 40px 60px;
+    border-radius: 6%;
+    padding: 40px 60px;
+    transition: 0.4s;
+
+}
+
+.bouton:hover {
+    transform: translate(0, -10px);
+}
+
+.bouton {
+    margin-top: 20%;
+
+}
+
+.ligne {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /**************************/
+    /** partie choix  des sae**/
+    /**************************/
+}
+
+.saebloc {
+
+    background-color: rgba(118, 148, 159, 0.5);
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    border-radius: 6%;
+}
+
+.btn {
+    display: flex;
+    text-decoration: none;
+    color: black;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(204, 106, 0);
+    border-radius: 6%;
+    margin: 10px;
+    width:fit-content;
+}
+
+.liensae {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /************************/
+    /** c'est pour faire 3  colones de SAE**/
+    /************************/  
+}
+
+    /**************************/
+    /** partie pages des SAE **/
+    /**************************/
+.pagessae{
+display:flex;
+flex-direction: column;
+}
+.hautpages{
+    color: aliceblue;
+justify-content: center;
+}
+.compet {
+   
+    justify-content: center;
+    background-color: blue;
+    width: fit-content;
+    border-radius: 6px;
+}
+.descrip{
+    color: aliceblue;
+}
+.ac{
+   
+    text-decoration:none;
+    color: rgb(35, 142, 236);
+
+}
+.backhome{
+    text-decoration: none;
+    background-color: black;
+    color: aliceblue;
+}
+.btnback{ 
+background-color: black;
+
+}
